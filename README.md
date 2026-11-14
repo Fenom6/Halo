@@ -80,15 +80,6 @@
 - マイクの自動音量調整・雑音除去は、測定を正確にするためオフにしています
 - 外部への通信は、文字（Google Fonts）の読み込みのみです
 
-## 公開のしかた
-
-ビルド不要の静的サイトです。リポジトリのファイルをそのまま配信すれば動作します。
-
-| 方法 | 手順 |
-| --- | --- |
-| GitHub Pages | Settings → Pages → Source を「GitHub Actions」にし、Actions の「Deploy to GitHub Pages」を実行します |
-| その他の静的ホスティング | `index.html`・`en.html`・`manifest*.webmanifest`・`sw.js`・`css/`・`js/`・`icons/` を配置します |
-
 ## 開発
 
 Node.js 20 以上が必要です（依存パッケージなし）。
